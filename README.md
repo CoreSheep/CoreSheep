@@ -13,6 +13,8 @@ Munich, Germany
 
 **I enjoy building agentic systems, RL algorithms & training neural nets**
 
+Passionate about LLMs, RL, Agents, Machine Intelligence, RSI, ML Research and SWE, especially the full lifecycle of LLMs, from pretraining and posttraining to inference.
+
 </div>
 
 ---

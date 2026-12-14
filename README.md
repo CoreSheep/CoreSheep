@@ -11,7 +11,7 @@ ML Engineer at **Apple**, building ML systems: LLM-powered multi-agent systems a
 M.Sc. Data & Computer Science, **Heidelberg University** · previously RecSys & AI agents at **Mercedes-Benz Group**  
 Munich, Germany
 
-**I enjoy building agentic systems & RL algorithms**
+**I enjoy building agentic systems, RL algorithms & training neural nets**
 
 </div>
 

@@ -21,7 +21,7 @@ Passionate about LLMs, RL, Agents, Machine Intelligence, RSI, ML Research and SW
 
 ### Projects
 
-- **[Lenat](https://github.com/CoreSheep/lenat)** — A general framework for heuristic learning. Across six MuJoCo tasks and Atari Breakout, 16.47 KiB of policy code passed 996 of 1,000 held-out trials without neural networks or gradient descent at runtime. [4K demos](https://github.com/CoreSheep/lenat/releases/tag/m4-demos-v1)
+- **[🍏 Trinkle](https://github.com/CoreSheep/trinkle)** — A general framework for heuristic learning. Across six MuJoCo tasks and Atari Breakout, 16.47 KiB of policy code passed 996 of 1,000 held-out trials without neural networks or gradient descent at runtime. [4K demos](https://github.com/CoreSheep/trinkle/releases/tag/m4-demos-v1)
 - **[Super Power](https://github.com/CoreSheep/SuperPower_OpenAI_Lio_Hackathon)**: AI agent for procurement automation. 2nd prize in the Lio track at the CSEE × OpenAI Hackathon in Munich. It finds the best supplier prices, confirms deliveries by email in one click and builds the data pipeline in seconds.
 - **[Company Atlas](https://coresheep.github.io/company-atlas/)**: a unified firmographic data platform with thousands of companies from open-source datasets (Airflow, Snowflake, dbt).
 - **[Emotion Net](https://coresheep.github.io/emotion-net/)**: an interactive web-based visualization platform for exploring multimodal emotion knowledge graphs.
